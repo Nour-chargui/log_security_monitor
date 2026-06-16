@@ -1,0 +1,19 @@
+Jun 16 10:00:01 server sshd[1234]: Failed password for invalid user admin from 192.168.1.100 port 54321 ssh2
+Jun 16 10:00:02 server sshd[1235]: Failed password for invalid user admin from 192.168.1.100 port 54322 ssh2
+Jun 16 10:00:03 server sshd[1236]: Failed password for invalid user admin from 192.168.1.100 port 54323 ssh2
+Jun 16 10:00:04 server sshd[1237]: Failed password for invalid user admin from 192.168.1.100 port 54324 ssh2
+Jun 16 10:00:05 server sshd[1238]: Failed password for invalid user admin from 192.168.1.100 port 54325 ssh2
+Jun 16 10:00:06 server sshd[1239]: Failed password for invalid user admin from 192.168.1.100 port 54326 ssh2
+Jun 16 10:05:01 server sshd[1240]: Accepted password for user user1 from 10.0.0.5 port 12345 ssh2
+Jun 16 10:10:00 server sshd[1241]: Failed password for root from 45.33.22.11 port 44444 ssh2
+Jun 16 10:10:01 server sshd[1242]: Failed password for root from 45.33.22.11 port 44445 ssh2
+Jun 16 10:10:02 server sshd[1243]: Failed password for root from 45.33.22.11 port 44446 ssh2
+Jun 16 10:10:03 server sshd[1244]: Failed password for root from 45.33.22.11 port 44447 ssh2
+Jun 16 10:10:04 server sshd[1245]: Failed password for root from 45.33.22.11 port 44448 ssh2
+Jun 16 10:10:05 server sshd[1246]: Failed password for root from 45.33.22.11 port 44449 ssh2
+Jun 16 10:10:06 server sshd[1247]: Failed password for root from 45.33.22.11 port 44450 ssh2
+Jun 16 10:10:07 server sshd[1248]: Failed password for root from 45.33.22.11 port 44451 ssh2
+Jun 16 10:10:08 server sshd[1249]: Failed password for root from 45.33.22.11 port 44452 ssh2
+Jun 16 10:10:09 server sshd[1250]: Failed password for root from 45.33.22.11 port 44453 ssh2
+Jun 16 10:10:10 server sshd[1251]: Failed password for root from 45.33.22.11 port 44454 ssh2
+Jun 16 10:15:00 server sshd[1252]: Accepted password for user admin from 192.168.1.50 port 55555 ssh2
