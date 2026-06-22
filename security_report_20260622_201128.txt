@@ -1,0 +1,12 @@
+LOG SECURITY REPORT
+===================
+Generated: Mon Jun 22 20:11:28 WAT 2026
+Log File: test_auth.log
+
+--- Failed Logins ---
+     11 45.33.22.11
+      6 192.168.1.100
+
+--- Successful Logins ---
+Jun 16 10:05:01 user from
+Jun 16 10:15:00 user from

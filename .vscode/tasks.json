@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Log Monitor",
+      "type": "shell",
+      "command": "chmod +x monitor.sh && ./monitor.sh test_auth.log",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
